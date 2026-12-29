@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kauneonga User Portal is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://kauneonga.com/
+Kauneonga User Portal provides the Kauneonga Liberty Platform, an all‑in‑one cloud‑based CCaaS (Contact Center as a Service) solution for answering services. The platform offers omnichannel communication, mobile apps, dynamic agent scripting, on‑call scheduling, workforce management, and real‑time reporting, helping businesses streamline operations, reduce costs, and improve customer satisfaction.
+
+**Areas:** Company · CCaaS · Cloud · ContactCenter · Omnichannel
+
+## Kauneonga User Portal on APIs.io
+
+Everything profiled for Kauneonga User Portal is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kauneonga-com/](https://apis.io/providers/kauneonga-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Kauneonga User Portal Create a Message API](https://apis.io/apis/kauneonga-com/kauneonga-com-create-a-message-api/) — The Create a Message API from Kauneonga User Portal, for create a message.
+- [Kauneonga User Portal Create a To Do API](https://apis.io/apis/kauneonga-com/kauneonga-com-create-a-to-do-api/) — The Create a To Do API from Kauneonga User Portal, for create a to do.
+- [Kauneonga User Portal Get a Call Recording API](https://apis.io/apis/kauneonga-com/kauneonga-com-get-a-call-recording-api/) — The Get a Call Recording API from Kauneonga User Portal, for get a call recording.
+- [Kauneonga User Portal Get a Message API](https://apis.io/apis/kauneonga-com/kauneonga-com-get-a-message-api/) — The Get a Message API from Kauneonga User Portal, for get a message.
+- [Kauneonga User Portal List Call Recordings API](https://apis.io/apis/kauneonga-com/kauneonga-com-list-call-recordings-api/) — The List Call Recordings API from Kauneonga User Portal, for list call recordings.
+- [Kauneonga User Portal List Messages API](https://apis.io/apis/kauneonga-com/kauneonga-com-list-messages-api/) — The List Messages API from Kauneonga User Portal, for list messages.
+- [Kauneonga User Portal List To Dos API](https://apis.io/apis/kauneonga-com/kauneonga-com-list-to-dos-api/) — The List To Dos API from Kauneonga User Portal, for list to dos.
+- [Kauneonga User Portal To Dos API](https://apis.io/apis/kauneonga-com/kauneonga-com-to-dos-api/) — The **To Dos** API schedules work for Liberty to execute on your behalf — outbound calls, AI-handled calls, SMS messages, recurring text campaigns, and…
+- [Kauneonga User Portal Update a Message API](https://apis.io/apis/kauneonga-com/kauneonga-com-update-a-message-api/) — The Update a Message API from Kauneonga User Portal, for update a message.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Kauneonga User Portal Agentic Access](https://apis.io/agentic-access/kauneonga-com/kauneonga-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CallRecordingListEnvelope](https://apis.io/schemas/kauneonga-com/kauneonga-com-call-recording-list-envelope/)
+- [MessageCreateRequest](https://apis.io/schemas/kauneonga-com/kauneonga-com-message-create-request/)
+- [MessageListEnvelope](https://apis.io/schemas/kauneonga-com/kauneonga-com-message-list-envelope/)
+- [ToDo](https://apis.io/schemas/kauneonga-com/kauneonga-com-to-do/)
+- [ToDoListEnvelope](https://apis.io/schemas/kauneonga-com/kauneonga-com-to-do-list-envelope/)
+- [ToDoRequest](https://apis.io/schemas/kauneonga-com/kauneonga-com-to-do-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kauneonga Com Context](https://apis.io/jsonld/kauneonga-com/kauneonga-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kauneonga User Portal API Rules](https://apis.io/rules/kauneonga-com/kauneonga-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kauneonga User Portal Authentication](https://apis.io/security/kauneonga-com/kauneonga-com-authentication/)
+- [Kauneonga User Portal Domain Security](https://apis.io/security/kauneonga-com/kauneonga-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://kauneonga.com/)
+- [GitHub](https://github.com/Kauneonga)
+
+## API Evangelist rating
+
+**Kin Score 37.9** — thin · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 66.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 17.9 |
+| Access clarity | 0.0 |
+
+**Agent readiness 69.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 12.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kauneonga-com/](https://apis.io/providers/kauneonga-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Kauneonga User Portal: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/kauneonga-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
